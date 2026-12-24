@@ -28,6 +28,11 @@ package Dijkstra;
     Shortest distance from A to D = 3
     Path from A to D: A -> B -> D
 
+    Additional Notes:
+    You get the answer even without priority queue. But Nodes have to reprocessed again, 
+    so visited logic in bfs should be removed to propagate the recalculated distance.
+    But this method takes longer, priority queue using greedy approach to get result quickly
+    
  */
 
  import java.util.*;
