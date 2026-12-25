@@ -29,9 +29,9 @@ package Dijkstra;
     Path from A to D: A -> B -> D
 
     Additional Notes:
-    You get the answer even without priority queue. But Nodes have to reprocessed again, 
-    so visited logic in bfs should be removed to propagate the recalculated distance.
-    But this method takes longer, priority queue using greedy approach to get result quickly
+    Visited node logic in bfs is removed so nodes can be reprocessed again and recalculate weights if lesser weight is found.
+    You get the answer even without priority queue. But it takes longer, so priority queue using greedy approach 
+    is used to get result as quickly as possible.
     
  */
 
